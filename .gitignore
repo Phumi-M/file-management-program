@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+database/file_manager.db
+database/file_manager.db-wal
+database/file_manager.db-shm
+database/file_manager.db-journal
